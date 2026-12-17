@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "piiscan-getprojects"
+version = "1.0.0"
+description = "PII detection and redaction in Python: find and mask emails, phone numbers, card numbers, IBANs, UK NI numbers, US SSNs, passport MRZ lines and dates of birth in logs, CSV, JSON and code repositories."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Pardeep Patel" }]  # pii:ignore (public author credit)
+keywords = ["pii", "privacy", "gdpr", "redaction", "data-protection", "dlp", "anonymization", "pseudonymization", "scanner"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "jsonschema>=4.20", "ruff>=0.6"]
+
+[project.scripts]
+piiscan = "piiscan.cli:main"
+
+[project.urls]
+Homepage = "https://getprojects.org/pii-detection-python/"
+Source = "https://github.com/GetProjectsIdea/PII-Detection-Redaction-Python"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+piiscan = ["demo/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 150
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "UP"]
+ignore = ["E731"]

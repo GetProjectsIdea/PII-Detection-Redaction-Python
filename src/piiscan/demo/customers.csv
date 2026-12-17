@@ -1,0 +1,5 @@
+customer_id,full_name,email,phone,date_of_birth,city,notes
+1001,Asha Verma,asha.verma@example.com,+44 7700 900123,1994-07-19,London,prefers email
+1002,Rohan Mehta,rohan.m@example.net,020 7946 0321,03/11/1988,Leeds,card on file 5555 5555 5555 4444
+1003,Elena Rossi,elena.rossi@example.org,07700 900456,21.02.1979,Milan,IBAN DE89 3704 0044 0532 0130 00
+1004,John Carter,john.carter@example.com,(202) 555-0178,1990-12-01,Austin,no notes

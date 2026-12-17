@@ -1,0 +1,12 @@
+{
+  "id": "u-7781",
+  "name": "Maria Schmidt",
+  "contact": {
+    "email": "maria.schmidt@example.org",
+    "mobile": "+44 113 496 0123",
+    "address": "12 Example Street, Leeds LS1 4AP"
+  },
+  "billing": {"card": "378282246310005", "iban": "NL91ABNA0417164300"},
+  "dob": "1992-08-14",
+  "preferences": {"newsletter": false, "language": "de"}
+}

@@ -1,0 +1,4 @@
+{"ts": "2026-03-02T10:00:00Z", "event": "signup", "user": {"email": "li.wei@example.com", "clientIp": "198.51.100.7"}}
+{"ts": "2026-03-02T10:01:00Z", "event": "profile_update", "user": {"name": "Li Wei", "phone": "+1 202-555-0110", "birthDate": "1985-05-30"}}
+{"ts": "2026-03-02T10:02:00Z", "event": "payout", "account": {"iban": "FR14 2004 1010 0505 0001 3M02 606", "amount": 120}}
+{"ts": "2026-03-02T10:03:00Z", "event": "heartbeat", "service": "billing", "ok": true}

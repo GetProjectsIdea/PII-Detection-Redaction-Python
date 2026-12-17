@@ -1,0 +1,6 @@
+- id: piiscan
+  name: piiscan (block personal data in commits)
+  description: Fails the commit when staged files contain emails, phone numbers, card numbers, IBANs, national ID numbers or dates of birth.
+  entry: piiscan scan --fail-on medium --color never
+  language: python
+  types: [text]

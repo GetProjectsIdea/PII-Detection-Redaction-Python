@@ -1,0 +1,10 @@
+2026-03-02T09:14:07Z INFO  auth  login ok user=asha.verma@example.com ip=203.0.113.42
+2026-03-02T09:14:09Z INFO  api   GET /v1/orders/90311 200 12ms build=20260302091409 version 10.4.2.1
+2026-03-02T09:15:31Z WARN  pay   card declined card=4111 1111 1111 1111 amount=49.99 GBP
+2026-03-02T09:15:44Z INFO  crm   callback requested phone=+44 7700 900123 name="Asha Verma"
+2026-03-02T09:16:02Z ERROR kyc   payload={"nino": "AB123456C", "dob": "1994-07-19", "postcode": "EC1A 1BB"}
+2026-03-02T09:16:05Z DEBUG sepa  mandate created iban=GB82 WEST 1234 5698 7654 32
+2026-03-02T09:17:40Z INFO  us    support ticket from (202) 555-0143, ssn 123-45-6789 supplied for verification
+2026-03-02T09:18:12Z INFO  ocr   passport scanned line2=L898902C36UTO7408122F1204159ZE184226B<<<<<10
+2026-03-02T09:18:30Z INFO  health check from 127.0.0.1 ok trace=4f2a9c0e7b1d4e6a
+2026-03-02T09:19:00Z INFO  notify sent receipt to noreply@example.org  # pii:ignore (system sender)
